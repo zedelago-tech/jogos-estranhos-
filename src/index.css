@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  /* Default Palette */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f4f6;
+  --text-primary: #000000;
+  --text-secondary: #4b5563;
+  --text-tertiary: #9ca3af;
+  --border-color: #e5e7eb;
+  --border-secondary: #d1d5db;
+  --card-border: #000000;
+  --icon-stroke: #000000;
+  --badge-border: #000000;
+  --accent-color: #000000;
+  --button-bg: #000000;
+  --button-text: #ffffff;
+  --button-hover: #333333;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+@media print {
+  @page {
+    margin: 1cm;
+    size: A4;
+  }
+}
